@@ -1,4 +1,4 @@
-# 🛍️ ShopSmart — Upgraded Flipkart-Inspired Storefront
+# ShopSmart — Upgraded Flipkart-Inspired Storefront
 
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)

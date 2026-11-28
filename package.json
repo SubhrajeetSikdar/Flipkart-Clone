@@ -1,0 +1,8 @@
+{
+  "name": "shopsmart-storefront",
+  "version": "2.0.0",
+  "description": "Enhanced Flipkart-inspired responsive demo storefront",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "check": "node --check server.js && node --check js/app.js"},
+  "license": "MIT"
+}

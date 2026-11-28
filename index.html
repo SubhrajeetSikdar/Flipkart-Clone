@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Shop electronics, fashion, home, sports and more in this demo storefront."><title>Flipkart-inspired Store | Shop smarter</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/utils.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body>
+<div class="top-strip">Big savings, everyday <span>•</span> Demo storefront — no real payments</div>
+<header class="site-header"><div class="nav-wrap"><a class="brand" href="#home" aria-label="Shop home"><span class="brand-mark">F</span><span>shop<span class="brand-light">smart</span><small>Explore deals</small></span></a>
+<form id="search-form" class="search"><input id="search-input" type="search" placeholder="Search for products, brands and more" aria-label="Search products"><button type="submit">Search</button></form>
+<div class="nav-actions"><button id="account-btn" class="nav-btn" type="button">♙ Account</button><button id="wishlist-btn" class="nav-btn" type="button">♡ Wishlist <span id="wish-count" class="pill">0</span></button><button id="cart-btn" class="nav-btn cart-btn" type="button">🛒 Cart <span id="cart-count" class="pill">0</span></button></div>
+</div></header>
+<nav class="category-nav" id="category-nav" aria-label="Product categories"></nav>
+<main id="home"><section class="hero"><div class="hero-copy"><span class="eyebrow">THE BIG SHOPPING DAYS</span><h1>Find your next<br><em>favourite thing.</em></h1><p>Great picks, better prices, and a little joy in every delivery.</p><button class="primary" id="shop-now">Explore products ↓</button></div><div class="hero-art"><div class="hero-orb"></div><div class="hero-product">🛍️</div><span class="hero-tag">Deals up to 50% off*</span></div></section>
+<section class="benefits"><div>🚚 <b>Quick delivery</b><small>Across selected locations</small></div><div>↩️ <b>Easy returns</b><small>Simple demo return policy</small></div><div>🔒 <b>Safe shopping</b><small>Secure demo experience</small></div><div>✨ <b>Curated picks</b><small>Products for every day</small></div></section>
+<section class="catalog"><div class="catalog-head"><div><span class="eyebrow">OUR COLLECTION</span><h2 id="catalog-title">Popular products</h2><p id="result-count" class="muted"></p></div><div class="catalog-controls"><label for="sort-select">Sort:</label><select id="sort-select"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option></select></div></div>
+<div class="toolbar"><div id="active-filter" class="muted">Showing all products</div><button id="clear-filter" class="text-btn" type="button">Clear filters</button></div><div id="product-grid" class="product-grid" aria-live="polite"></div><div id="empty-state" class="empty hidden">No products found. Try another search or category.</div></section></main>
+<footer><div class="footer-main"><div><h3>ShopSmart</h3><p>A modern, Flipkart-inspired demo store.</p></div><div><h4>Shop</h4><a href="#home">All products</a><a href="#home" data-category="Electronics">Electronics</a><a href="#home" data-category="Home">Home & living</a></div><div><h4>Help</h4><p>Demo only — checkout and payment are simulated.</p><a href="mailto:hello@example.com">Contact</a></div></div><div class="footer-bottom">© <span id="year"></span> ShopSmart · Educational project</div></footer>
+<div id="toast" class="toast" role="status"></div><div id="overlay" class="overlay hidden"></div><aside id="drawer" class="drawer hidden" aria-label="Shopping cart"><div class="drawer-head"><h2 id="drawer-title">Your cart</h2><button id="close-drawer" aria-label="Close">×</button></div><div id="drawer-content"></div></aside>
+<dialog id="product-dialog"><button class="dialog-close" id="dialog-close" aria-label="Close">×</button><div id="dialog-content"></div></dialog>
+<script src="js/app.js"></script></body></html>
